@@ -1,0 +1,82 @@
+{
+    "status": "completed",
+    "project_name": "pdftest_1119",
+    "created_at": 1763708751.7132087,
+    "start_time": 1763708751.735423,
+    "data": [
+        {
+            "file_name": "7-11.pdf",
+            "text_chunk_id": [
+                "7-11_txt_p000_0",
+                "7-11_txt_p001_0",
+                "7-11_txt_p002_0",
+                "7-11_txt_p003_0",
+                "7-11_txt_p004_0"
+            ],
+            "text_string": [
+                "Page 0:\n統一超商 2024 年度企業社會責任報告書\n7-ELEVEN 永續經營 共創美好生活\n[Image: https://example.com/images/7-11_cover.jpg]\n統一超商股份有限公司\nPresident Chain Store Corporation\nCSR Report 2024",
+                "Page 1:\n關於統一超商\n統一超商股份有限公司（President Chain Store Corporation）成立於1978年，為統一企業集團旗下流通事業，經營7-ELEVEN便利商店品牌。截至2024年底，全台門市總數突破7,000家，為台灣最大連鎖便利商店體系。\n統一超商以「成為最貼近消費者生活的服務平台」為企業願景，透過持續創新與數位轉型，提供消費者全方位的生活便利服務。\n營運概況\n・全台門市數：超過7,000家\n・年營業額：超過新台幣2,800億元\n・員工人數：超過90,000人（含門市人員）\n・服務範圍：涵蓋鮮食、日用品、代收代付、物流配送等多元服務\n\n核心服務項目\n・OPEN POINT 會員生態系：整合集團資源，提供點數經濟與會員專屬優惠\n・ibon 便利生活站：多功能事務機，提供票務、繳費、列印等便利服務\n・交貨便：店到店物流服務，便捷的包裹收送體驗\n・CITY CAFE：現煮咖啡品牌，年銷售超過4億杯\n[Image: https://example.com/images/7-11_store.jpg]",
+                "Page 2:\n數位轉型策略\n統一超商積極推動數位轉型，以科技驅動營運效率提升與消費者體驗優化。\n\n智慧門市\n・導入AI影像辨識系統，優化門市商品陳列與庫存管理\n・智慧節能系統：透過IoT感測器監控門市用電，年節省電力達15%\n・自助結帳機台：減少排隊等候時間，提升消費者購物體驗\n\n數據驅動決策\n・運用大數據分析消費者購買行為，精準進行商品組合優化\n・AI預測模型：準確預估鮮食需求量，減少食物浪費達20%\n・動態定價系統：針對即期品進行智慧折扣，兼顧營收與永續\n\n全通路整合\n・OPEN POINT APP：整合線上線下消費場景，會員數突破1,800萬\n・統一超商線上購物：提供24小時線上訂購、門市取貨服務\n・外送平台合作：與主要外送平台串接，拓展服務觸及範圍\n[Image: https://example.com/images/7-11_digital.jpg]\n[Image: https://example.com/images/7-11_smart_store.jpg]",
+                "Page 3:\n永續發展策略\n統一超商以「永續經營、共創美好」為永續願景，從環境、社會、治理三大面向推動ESG策略。\n\n環境永續\n・2030年減碳目標：相較2020年基準年，範疇一與範疇二排放量減少40%\n・綠色門市：已建置超過500家太陽能發電門市，年發電量達800萬度\n・循環經濟：推動減塑政策，自備杯優惠累計減少超過1億個一次性杯具\n・惜食計畫：透過i珍食APP與友善食光機制，年減少食物浪費達3,000公噸\n\n社會共融\n・好鄰居文教基金會：深耕社區服務超過20年，累計投入超過新台幣10億元\n・門市愛心捐款機制：串聯超過30個公益團體，年募集善款超過2億元\n・高齡友善服務：全台設置超過2,000家樂齡友善門市\n・在地小農合作：扶植超過200位在地農友，年採購金額達5億元\n\n公司治理\n・董事會獨立董事比例達50%\n・連續5年獲得公司治理評鑑前5%\n・資訊安全管理通過ISO 27001認證\n[Image: https://example.com/images/7-11_esg.jpg]",
+                "Page 4:\n營運績效摘要\n<table><tr><td>指標</td><td>2022年</td><td>2023年</td><td>2024年</td></tr><tr><td>門市總數</td><td>6,711家</td><td>6,899家</td><td>7,062家</td></tr><tr><td>合併營收（億元）</td><td>2,538</td><td>2,689</td><td>2,841</td></tr><tr><td>每股盈餘（元）</td><td>9.52</td><td>10.18</td><td>10.85</td></tr><tr><td>OPEN POINT會員數</td><td>1,500萬</td><td>1,650萬</td><td>1,820萬</td></tr><tr><td>CITY CAFE年銷售杯數</td><td>3.8億杯</td><td>4.0億杯</td><td>4.3億杯</td></tr><tr><td>綠色門市數量</td><td>320家</td><td>420家</td><td>530家</td></tr><tr><td>減碳成效（公噸CO2e）</td><td>12,000</td><td>18,500</td><td>25,000</td></tr></table>\n\n未來展望\n統一超商將持續深化數位轉型與ESG策略，以科技賦能服務創新，朝向2030年淨零碳排路徑邁進。同時，積極拓展海外市場，將台灣成功經驗輸出至菲律賓、東南亞等地區，持續創造企業永續價值。\n\n聯絡資訊\n統一超商股份有限公司\n地址：台北市信義區東興路65號\n電話：(02) 2747-8711\n網站：www.7-11.com.tw\n[Image: https://example.com/images/7-11_performance.jpg]"
+            ],
+            "img_reference": [
+                [],
+                [],
+                [],
+                [],
+                []
+            ],
+            "text_embedding": [
+                [0.0023064255, -0.009327292, 0.015797347, -0.0077686986, 0.0048756218],
+                [-0.006352029, 0.019422574, -0.025691882, 0.0044790963, 0.031805765],
+                [0.011438751, -0.003297618, 0.028493712, -0.017652094, 0.009183542],
+                [-0.008126937, 0.022541893, -0.011764025, 0.005689431, -0.019847562],
+                [0.003981247, -0.014523689, 0.007841563, 0.021395847, -0.006729184]
+            ],
+            "image_chunk_id": [
+                "7-11_img_p000_0",
+                "7-11_img_p001_0",
+                "7-11_img_p002_0",
+                "7-11_img_p002_1",
+                "7-11_img_p003_0",
+                "7-11_img_p004_0"
+            ],
+            "image_string": [
+                "The image is a cover page for a CSR (Corporate Social Responsibility) report. The background features a gradient from warm orange at the top to soft green at the bottom, symbolizing sustainability and warmth. At the center, the iconic 7-ELEVEN logo is prominently displayed with its distinctive red, orange, and green color scheme. Below the logo, bold Chinese text reads '統一超商 2024 年度企業社會責任報告書' (President Chain Store Corporation 2024 CSR Report). A modern 7-ELEVEN storefront is depicted at the bottom portion of the image, showing glass doors, illuminated signage, and customers entering the store. The overall design is clean and professional, using a color palette that aligns with the brand identity while emphasizing environmental consciousness.",
+                "The image shows a modern 7-ELEVEN convenience store in Taiwan. The storefront features the signature illuminated 7-ELEVEN logo with the red, orange, and green striped design above the entrance. Large glass windows reveal a well-organized interior with neatly arranged shelves containing snacks, beverages, and daily necessities. A CITY CAFE counter is visible on the left side with an espresso machine and menu display. An ibon kiosk (multifunction printer/service machine) stands near the entrance. The store has bright LED lighting throughout, creating a welcoming atmosphere. Outside, there is a small seating area with tables and chairs under an awning. The sidewalk shows pedestrians walking by in a typical urban Taiwanese setting. The store appears clean, well-maintained, and equipped with modern point-of-sale systems at the checkout counter.",
+                "The image is an infographic illustrating 7-ELEVEN's digital transformation strategy. The layout is divided into three main sections arranged horizontally. On the left, a section titled '智慧門市' (Smart Store) shows icons representing AI cameras, IoT sensors, and self-checkout machines, connected by dotted lines to a central cloud icon. The middle section titled '數據驅動' (Data-Driven) displays a dashboard mockup with bar charts showing sales predictions, pie charts for product mix analysis, and a line graph depicting waste reduction trends. The right section titled '全通路整合' (Omnichannel Integration) shows a smartphone displaying the OPEN POINT APP interface, connected to icons representing physical stores, online shopping, and delivery platforms. The color scheme uses the 7-ELEVEN brand colors (green, orange, red) with a white background, and all text labels are in Traditional Chinese.",
+                "The image depicts a futuristic smart store concept interior. The ceiling is equipped with visible IoT sensors and AI cameras marked with subtle blue indicator lights. Digital price tags with e-ink displays are visible on product shelves. A self-checkout station occupies the foreground, showing a touchscreen interface with a QR code scanner and contactless payment terminal. In the background, an employee uses a tablet device to check inventory data displayed in real-time. The store lighting is energy-efficient LED panels that emit a comfortable warm white glow. A digital signage screen on the wall displays promotional content alongside real-time energy consumption metrics. The overall aesthetic is modern and technology-forward while maintaining the familiar 7-ELEVEN brand elements.",
+                "The image is a sustainability-themed infographic for 7-ELEVEN Taiwan. The background is a soft gradient from light green to white. At the top, three large circular icons represent the ESG pillars: a green leaf for Environment, connected hands for Social, and a shield with checkmark for Governance. Below each icon, key statistics are displayed in bold colored numbers: '40% 減碳目標' (40% carbon reduction target) under Environment, '10億元 社區投入' (NT$1 billion community investment) under Social, and '前5% 公司治理' (Top 5% corporate governance) under Governance. The bottom half shows a timeline from 2020 to 2030 with milestone markers showing the progression of green store deployments (320→420→530→target 1000). Solar panel icons and wind turbine illustrations decorate the edges. The 7-ELEVEN logo appears in the top-right corner.",
+                "The image displays a performance dashboard with a clean white background and a data table at the center. The table has four columns (指標, 2022年, 2023年, 2024年) with seven rows of data showing key metrics including store count, revenue, EPS, membership numbers, coffee sales, green stores, and carbon reduction figures. Each row uses alternating light gray and white backgrounds for readability. To the right of the table, three small trend charts visualize year-over-year growth: an upward line chart for revenue growth, a bar chart comparing membership growth, and a downward-trending area chart showing carbon emissions reduction. The charts use green and orange accent colors consistent with the 7-ELEVEN brand palette. Below the table, a brief paragraph outlines future outlook goals with bullet points."
+            ],
+            "image_path": [
+                "https://example.com/images/7-11_cover.jpg",
+                "https://example.com/images/7-11_store.jpg",
+                "https://example.com/images/7-11_digital.jpg",
+                "https://example.com/images/7-11_smart_store.jpg",
+                "https://example.com/images/7-11_esg.jpg",
+                "https://example.com/images/7-11_performance.jpg"
+            ],
+            "image_page_index": [
+                0,
+                1,
+                2,
+                2,
+                3,
+                4
+            ],
+            "image_embedding": [
+                [0.013842156, -0.007291483, 0.021573894, -0.004812367, 0.009156732],
+                [-0.011294578, 0.018463921, -0.006738245, 0.024891536, -0.013572684],
+                [0.008917342, -0.021684573, 0.014329867, 0.006451289, -0.018734621],
+                [0.015623481, 0.003892156, -0.019847235, 0.011568423, -0.007234891],
+                [-0.009183647, 0.025471893, -0.012846735, -0.005927184, 0.017342568],
+                [0.006729384, -0.014892356, 0.022148967, -0.008463521, 0.011937284]
+            ],
+            "pdf_layout": "https://example.com/files/7-11_layout.pdf"
+        }
+    ],
+    "end_time": 1763708812.438036,
+    "result": "finished"
+}
